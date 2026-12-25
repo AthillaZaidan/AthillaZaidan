@@ -9,11 +9,8 @@ Specializing in **Software Engineering** & **AI / ML** — currently diving into
   <a href="https://athilla.tech">
     <img src="https://img.shields.io/badge/Portfolio-athilla.tech-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://x.com/AthillaZ">
-    <img src="https://img.shields.io/badge/X-@AthillaZ-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
-  </a>
-  <a href="https://github.com/AthillaZaidan">
-    <img src="https://img.shields.io/badge/GitHub-AthillaZaidan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://www.linkedin.com/in/AthillaZaidan">
+    <img src="https://img.shields.io/badge/LinkedIn-AthillaZaidan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
 
@@ -26,9 +23,8 @@ Specializing in **Software Engineering** & **AI / ML** — currently diving into
 <table>
   <tr>
     <td width="50%" valign="top">
-      <sub>🥇 <b>1st National Winner</b> · Garuda Hacks 7.0</sub><br />
-      <h3><a href="https://github.com/AthillaZaidan/SafeTrip">SafeTrip</a></h3>
-      Real-time railway CCTV safety system with human-in-the-loop alerting and VLM-assisted post-incident investigation.<br /><br />
+      <h3>🥇 1st National Winner · Garuda Hacks 7.0</h3>
+      <b><a href="https://github.com/AthillaZaidan/SafeTrip">SafeTrip</a></b> — Real-time railway CCTV safety system with human-in-the-loop alerting and VLM-assisted post-incident investigation.<br /><br />
       <b>Highlights:</b> Live intrusion, person-down &amp; crowd-compression detection + automated evidence timelines.<br /><br />
       <code>Python</code> <code>YOLO11</code> <code>ByteTrack</code> <code>OpenCV</code> <code>Qwen3 4B</code> <code>Gemini VLM</code>
       <br /><br />
@@ -41,9 +37,8 @@ Specializing in **Software Engineering** & **AI / ML** — currently diving into
       </details>
     </td>
     <td width="50%" valign="top">
-      <sub>🥈 <b>2nd National Winner</b> · Compfest 18 AI Innovation Challenge (UI)</sub><br />
-      <h3><a href="https://github.com/AthillaZaidan/Fishora">Fishora</a></h3>
-      AI catch-intelligence platform combining gated vision classification with a source-cited writer–critic RAG pipeline.<br /><br />
+      <h3>🥈 2nd National Winner · Compfest 18 AI Innovation Challenge (UI)</h3>
+      <b><a href="https://github.com/AthillaZaidan/Fishora">Fishora</a></b> — AI catch-intelligence platform combining gated vision classification with a source-cited writer–critic RAG pipeline.<br /><br />
       <b>Metrics:</b> <b>86%</b> field accuracy · <b>1.6%</b> confident error (down from 21.3%) · <b>100%</b> evidence-supported claims.<br /><br />
       <code>DINOv3</code> <code>RAG</code> <code>Agentic Workflow</code> <code>PGVector</code>
       <br /><br />
@@ -58,9 +53,8 @@ Specializing in **Software Engineering** & **AI / ML** — currently diving into
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>🥉 <b>3rd International Winner</b> · Data Analysis Competition PRS ITS 2026</sub><br />
-      <h3><a href="https://github.com/IndomaretLabtekV/prs-its-2026">Healthcare Claim Fraud Ranking</a></h3>
-      Leakage-free fraud ranking ensemble built for a strict 5% audit budget across 160K+ insurance claims.<br /><br />
+      <h3>🥉 3rd International Winner · Data Analysis Competition PRS ITS 2026</h3>
+      <b><a href="https://github.com/IndomaretLabtekV/prs-its-2026">Healthcare Claim Fraud Ranking</a></b> — Leakage-free fraud ranking ensemble built for a strict 5% audit budget across 160K+ insurance claims.<br /><br />
       <b>Metrics:</b> <b>0.9705</b> OOF Normalized Recall@5% · caught <b>7,772</b> fraud claims in 8,008 audits.<br /><br />
       <code>Python</code> <code>CatBoost</code> <code>LightGBM</code> <code>XGBoost</code> <code>scikit-learn</code>
       <br /><br />
@@ -73,9 +67,8 @@ Specializing in **Software Engineering** & **AI / ML** — currently diving into
       </details>
     </td>
     <td width="50%" valign="top">
-      <sub>🏅 <b>1st Honorable Mention</b> · Data Mining HOLOGY 9.0 (UB)</sub><br />
-      <h3><a href="https://github.com/IndomaretLabtekV/hology">Paddy Field Segmentation</a></h3>
-      High-resolution Pleiades satellite imagery segmentation with spatial validation and D4 test-time augmentation.<br /><br />
+      <h3>🏅 1st Honorable Mention · Data Mining HOLOGY 9.0 (UB)</h3>
+      <b><a href="https://github.com/IndomaretLabtekV/hology">Paddy Field Segmentation</a></b> — High-resolution Pleiades satellite imagery segmentation with spatial validation and D4 test-time augmentation.<br /><br />
       <b>Architecture:</b> Satellite-pretrained <b>DINOv3 ViT-L</b> encoder + <b>DPT &amp; FPN</b> decoder.<br /><br />
       <code>Python</code> <code>PyTorch</code> <code>DINOv3</code> <code>Segmentation</code>
       <br /><br />
@@ -90,9 +83,8 @@ Specializing in **Software Engineering** & **AI / ML** — currently diving into
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <sub>🏆 <b>4th National Winner</b> · Harvard HSIL Hackathon</sub><br />
-      <h3><a href="https://github.com/AthillaZaidan/Cognify">Cognify</a></h3>
-      Privacy-first mobile app detecting ADHD relapse early from passive smartphone metadata signals.<br /><br />
+      <h3>🏆 4th National Winner · Harvard HSIL Hackathon</h3>
+      <b><a href="https://github.com/AthillaZaidan/Cognify">Cognify</a></b> — Privacy-first mobile app detecting ADHD relapse early from passive smartphone metadata signals.<br /><br />
       <b>Metrics:</b> <b>0.85 AUC-ROC</b> on OBF-Psychiatric dataset with per-alert SHAP explanations.<br /><br />
       <code>Python</code> <code>scikit-learn</code> <code>Isolation Forest</code> <code>SHAP</code>
       <br /><br />
@@ -105,9 +97,8 @@ Specializing in **Software Engineering** & **AI / ML** — currently diving into
       </details>
     </td>
     <td width="50%" valign="top">
-      <sub>🏆 <b>5th National Winner</b> · Hackfest 2026</sub><br />
-      <h3><a href="https://github.com/AthillaZaidan/Vokara">Vokara</a></h3>
-      Citizen aspiration platform that clusters complaints semantically, prioritizes by region, and drafts policy briefs.<br /><br />
+      <h3>🏆 5th National Winner · Hackfest 2026</h3>
+      <b><a href="https://github.com/AthillaZaidan/Vokara">Vokara</a></b> — Citizen aspiration platform that clusters complaints semantically, prioritizes by region, and drafts policy briefs.<br /><br />
       <b>Metrics:</b> <b>85.2% macro F1</b> multi-task IndoBERTweet + automated 7-section policy briefs.<br /><br />
       <code>NLP</code> <code>IndoBERT</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Qwen 3.5</code>
       <br /><br />
@@ -180,19 +171,9 @@ Specializing in **Software Engineering** & **AI / ML** — currently diving into
 
 ## 🧰 Tech Stack
 
-<p align="left">
-  <img src="./tech-stack-marquee.svg" alt="Tech Stack" width="100%" />
-</p>
-
-<details>
-  <summary>View full stack by category</summary>
-  <br />
-
-| Domain | Technologies |
-| --- | --- |
-| **AI / ML** | Python, PyTorch, scikit-learn, CatBoost, LightGBM, XGBoost, OpenCV, YOLO, RAG, PGVector |
-| **Backend & Data** | Go, FastAPI, Node.js, PostgreSQL, RabbitMQ, Prisma, Supabase |
-| **Frontend** | TypeScript, React, Next.js, Vite, Tailwind CSS |
-| **Infra & Systems** | Docker, Terraform, Ansible, Caddy, Linux, Prometheus, Grafana, Loki, Git |
-
-</details>
+| Category | Stack |
+| :--- | :--- |
+| **AI / ML** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,pytorch,sklearn,opencv&theme=dark"><img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,opencv&theme=light" height="36" alt="AI / ML stack" /></picture> |
+| **Backend & Data** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,fastapi,nodejs,postgres,rabbitmq,prisma,supabase&theme=dark"><img src="https://skillicons.dev/icons?i=go,fastapi,nodejs,postgres,rabbitmq,prisma,supabase&theme=light" height="36" alt="Backend and Data stack" /></picture> |
+| **Frontend** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css&theme=dark"><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,html,css&theme=light" height="36" alt="Frontend stack" /></picture> |
+| **Infra & Systems** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,terraform,ansible,linux,prometheus,grafana,git,github,vercel&theme=dark"><img src="https://skillicons.dev/icons?i=docker,terraform,ansible,linux,prometheus,grafana,git,github,vercel&theme=light" height="36" alt="Infra and Systems stack" /></picture> |
