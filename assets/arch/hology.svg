@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" font-family="'Helvetica Neue', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif">
+  <defs>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-6%" y="-6%" width="112%" height="118%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+    <filter id="titleShadow" x="-6%" y="-10%" width="112%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#2563eb" flood-opacity="0.28"/>
+    </filter>
+    <marker id="arrowDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#1e293b"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563eb"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#0d9488"/>
+    </marker>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="0" y="0" width="1280" height="640" fill="#ffffff"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="638.5" rx="12" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="448" y="14" width="384" height="36" rx="18" fill="url(#titleGrad)" filter="url(#titleShadow)"/>
+  <text x="640" y="37" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700" letter-spacing="-0.2">HOLOGY 9.0 HoloMine Architecture</text>
+  <text x="640" y="67" text-anchor="middle" fill="#475569" font-size="11.2" font-weight="500">Team IndomaretLabtekV  ·  4th Overall (Juara Harapan 1)  ·  3 Data-Mining Tracks  ·  Single NVIDIA RTX 5090 (32 GB)</text>
+
+  <!-- Legend -->
+  <rect x="910" y="17" width="346" height="30" rx="6" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" filter="url(#cardShadow)"/>
+  <line x1="924" y1="32" x2="948" y2="32" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+  <text x="955" y="35.5" fill="#334155" font-size="9.5" font-weight="600">Track Pipeline</text>
+  <line x1="1032" y1="32" x2="1056" y2="32" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowDark)"/>
+  <text x="1063" y="35.5" fill="#334155" font-size="9.5" font-weight="600">Submission Feed</text>
+  <rect x="1154" y="25" width="14" height="14" rx="2.5" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <text x="1174" y="35.5" fill="#991b1b" font-size="9.5" font-weight="600">Leak / Audit</text>
+
+  <!-- ==================== COLUMN 1: TASK 1 MAMMOGRAMS ==================== -->
+  <rect x="24" y="92" width="398" height="380" rx="10" fill="#f8fbff" stroke="#2563eb" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <rect x="36" y="81" width="232" height="20" rx="4" fill="#0f172a"/>
+  <text x="152" y="94.5" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700">Task 1 · Breast Cancer Classification</text>
+
+  <!-- T1 Stage 1: Data -->
+  <rect x="38" y="114" width="370" height="62" rx="8" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.2" filter="url(#cardShadow)"/>
+  <circle cx="66" cy="145" r="15" fill="#eff6ff"/>
+  <rect x="57" y="137" width="18" height="16" rx="2" fill="none" stroke="#2563eb" stroke-width="1.5"/>
+  <circle cx="63" cy="142.5" r="2" fill="#2563eb"/>
+  <path d="M58 150 L64 145 L68 148.5 L72 144 L74 150 Z" fill="#93c5fd"/>
+  <text x="92" y="135" fill="#0f172a" font-size="11.2" font-weight="700">AISSLab / MDCMI-BC Mammograms</text>
+  <text x="92" y="151" fill="#475569" font-size="9.1">212 train / 54 test · CC + MLO views per patient</text>
+  <text x="92" y="165" fill="#2563eb" font-size="8.6" font-weight="700">Normal / Benign / Malignant  ·  patient-disjoint test</text>
+
+  <line x1="223" y1="176" x2="223" y2="191" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+  <!-- T1 Stage 2: Leak Fixes -->
+  <rect x="38" y="195" width="370" height="72" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3" filter="url(#cardShadow)"/>
+  <rect x="48" y="186" width="144" height="15" rx="3" fill="#b91c1c"/>
+  <text x="120" y="196.5" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="700">2 Leaks Caught · 41 EDA</text>
+  <circle cx="56" cy="222" r="7.5" fill="#991b1b"/>
+  <text x="56" y="225" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="700">1</text>
+  <text x="69" y="224" fill="#7f1d1d" font-size="8.9"><tspan font-weight="700">Format leak:</tspan> gray q95 vs RGB q75 (AUC 0.988) → re-encode q75</text>
+  <circle cx="56" cy="247" r="7.5" fill="#991b1b"/>
+  <text x="56" y="250" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="700">2</text>
+  <text x="69" y="249" fill="#7f1d1d" font-size="8.9"><tspan font-weight="700">Cross-view leak:</tspan> OCR + Hungarian pairs (0.93 prec) → GroupKF</text>
+
+  <line x1="223" y1="267" x2="223" y2="282" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+  <!-- T1 Stage 3: Model -->
+  <rect x="38" y="286" width="370" height="90" rx="8" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.2" filter="url(#cardShadow)"/>
+  <rect x="48" y="277" width="132" height="15" rx="3" fill="#0f172a"/>
+  <text x="114" y="287.5" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="700">Backbones + Pair Fusion</text>
+  <text x="52" y="309" fill="#0f172a" font-size="10.8" font-weight="700">Mammo-FM EffNet-B5  +  DINOv3 ViT</text>
+  <text x="52" y="326" fill="#475569" font-size="9">Tissue-crop letterbox (1344×720 → 44% to 63% tissue tokens)</text>
+  <text x="52" y="341" fill="#475569" font-size="9">Robust p99.8 scaling · chest-wall flip · LLRD · aux B-vs-M head</text>
+  <text x="52" y="361" fill="#2563eb" font-size="8.6" font-weight="700">CC+MLO pair fusion  ·  multi-fold &amp; multi-seed ensemble</text>
+
+  <line x1="223" y1="376" x2="223" y2="391" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+  <!-- T1 Stage 4: Result -->
+  <rect x="38" y="395" width="370" height="63" rx="8" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="56" y="421" fill="#1e3a8a" font-size="9.5" font-weight="700">MACRO F1</text>
+  <text x="56" y="443" fill="#0f172a" font-size="21" font-weight="800" letter-spacing="-0.5">0.90413</text>
+  <line x1="186" y1="408" x2="186" y2="446" stroke="#bfdbfe" stroke-width="1.2"/>
+  <text x="202" y="422" fill="#0f172a" font-size="11" font-weight="700">Private Rank  5 / 65</text>
+  <text x="202" y="438" fill="#475569" font-size="8.9">v5–v7 leak-free pipeline</text>
+  <text x="202" y="450" fill="#2563eb" font-size="8.3" font-weight="600">zero file-metadata prior</text>
+
+  <!-- ==================== COLUMN 2: TASK 2 PROPERTY PRICE ==================== -->
+  <rect x="441" y="92" width="398" height="380" rx="10" fill="#faf8ff" stroke="#7c3aed" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <rect x="453" y="81" width="218" height="20" rx="4" fill="#0f172a"/>
+  <text x="562" y="94.5" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700">Task 2 · Property Price Regression</text>
+
+  <!-- T2 Stage 1: Data -->
+  <rect x="455" y="114" width="370" height="62" rx="8" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#cardShadow)"/>
+  <circle cx="483" cy="145" r="15" fill="#f5f3ff"/>
+  <rect x="475" y="137" width="16" height="16" rx="2" fill="none" stroke="#7c3aed" stroke-width="1.5"/>
+  <line x1="478.5" y1="142" x2="487.5" y2="142" stroke="#7c3aed" stroke-width="1.3"/>
+  <line x1="478.5" y1="146" x2="487.5" y2="146" stroke="#7c3aed" stroke-width="1.3"/>
+  <line x1="478.5" y1="150" x2="484" y2="150" stroke="#7c3aed" stroke-width="1.3"/>
+  <text x="509" y="135" fill="#0f172a" font-size="11.2" font-weight="700">Free-Text Property Listings</text>
+  <text x="509" y="151" fill="#475569" font-size="9.1">14,640 train / 3,659 test · single description column</text>
+  <text x="509" y="165" fill="#7c3aed" font-size="8.6" font-weight="700">listPrice $1 – $80M  ·  raw skew 15.29 → log skew -0.22</text>
+
+  <line x1="640" y1="176" x2="640" y2="191" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+  <!-- T2 Stage 2: Findings & Bug Fix -->
+  <rect x="455" y="195" width="370" height="72" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3" filter="url(#cardShadow)"/>
+  <rect x="465" y="186" width="146" height="15" rx="3" fill="#b91c1c"/>
+  <text x="538" y="196.5" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="700">Target &amp; Optimizer Fixes</text>
+  <circle cx="473" cy="222" r="7.5" fill="#991b1b"/>
+  <text x="473" y="225" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="700">1</text>
+  <text x="486" y="224" fill="#7f1d1d" font-size="8.9"><tspan font-weight="700">Log-L1 objective:</tspan> median beats raw $ by -30.8% MAE</text>
+  <circle cx="473" cy="247" r="7.5" fill="#991b1b"/>
+  <text x="473" y="250" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="700">2</text>
+  <text x="486" y="249" fill="#7f1d1d" font-size="8.9"><tspan font-weight="700">Tail &amp; v2 bug:</tspan> &gt;$5M = 31% err · fixed skipped LN/rel_emb</text>
+
+  <line x1="640" y1="267" x2="640" y2="282" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+  <!-- T2 Stage 3: Model -->
+  <rect x="455" y="286" width="370" height="90" rx="8" fill="#ffffff" stroke="#ddd6fe" stroke-width="1.2" filter="url(#cardShadow)"/>
+  <rect x="465" y="277" width="136" height="15" rx="3" fill="#0f172a"/>
+  <text x="533" y="287.5" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="700">Late-Fusion Ensemble (v3)</text>
+  <text x="469" y="309" fill="#0f172a" font-size="10.8" font-weight="700">DeBERTa-v3-large  +  Sparse  +  LightGBM</text>
+  <text x="469" y="326" fill="#475569" font-size="9">5-fold · 5 epochs · 640-token window · masked mean pooling</text>
+  <text x="469" y="341" fill="#475569" font-size="9">TF-IDF Ridge/SVR + LightGBM (area, beds, baths facts)</text>
+  <text x="469" y="361" fill="#7c3aed" font-size="8.6" font-weight="700">isotonic calibration blend  ·  exp(median log price)</text>
+
+  <line x1="640" y1="376" x2="640" y2="391" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+  <!-- T2 Stage 4: Result -->
+  <rect x="455" y="395" width="370" height="63" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="473" y="421" fill="#5b21b6" font-size="9.5" font-weight="700">MAE  (lower is better)</text>
+  <text x="473" y="443" fill="#0f172a" font-size="21" font-weight="800" letter-spacing="-0.5">313,989.54</text>
+  <line x1="628" y1="408" x2="628" y2="446" stroke="#ddd6fe" stroke-width="1.2"/>
+  <text x="644" y="422" fill="#0f172a" font-size="11" font-weight="700">Private Rank  6 / 62</text>
+  <text x="644" y="438" fill="#475569" font-size="8.9">OOF 267,139 · Public 310,224</text>
+  <text x="644" y="450" fill="#7c3aed" font-size="8.3" font-weight="600">v1 470,941 → v3 267,139 OOF</text>
+
+  <!-- ==================== COLUMN 3: FINAL PADDY SEGMENTATION ==================== -->
+  <rect x="858" y="92" width="398" height="380" rx="10" fill="#f4fbfa" stroke="#0d9488" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <rect x="870" y="81" width="218" height="20" rx="4" fill="#0f172a"/>
+  <text x="979" y="94.5" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700">Final · Paddy Field Segmentation</text>
+
+  <!-- F Stage 1: Data -->
+  <rect x="872" y="114" width="370" height="62" rx="8" fill="#ffffff" stroke="#99f6e4" stroke-width="1.2" filter="url(#cardShadow)"/>
+  <circle cx="900" cy="145" r="15" fill="#f0fdfa"/>
+  <rect x="891" y="137" width="18" height="16" rx="2" fill="none" stroke="#0d9488" stroke-width="1.5"/>
+  <line x1="897" y1="137" x2="897" y2="153" stroke="#0d9488" stroke-width="1"/>
+  <line x1="903" y1="137" x2="903" y2="153" stroke="#0d9488" stroke-width="1"/>
+  <line x1="891" y1="145" x2="909" y2="145" stroke="#0d9488" stroke-width="1"/>
+  <text x="926" y="135" fill="#0f172a" font-size="11.2" font-weight="700">Sepatan Timur Pleiades Tiles</text>
+  <text x="926" y="151" fill="#475569" font-size="9.1">123 train / 129 test · 1024×1024 RGB imagery</text>
+  <text x="926" y="165" fill="#0d9488" font-size="8.6" font-weight="700">spatially separate public/private blocks  ·  8-hr final</text>
+
+  <line x1="1057" y1="176" x2="1057" y2="191" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+  <!-- F Stage 2: Spatial & Radiometric Audits -->
+  <rect x="872" y="195" width="370" height="72" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="4,3" filter="url(#cardShadow)"/>
+  <rect x="882" y="186" width="166" height="15" rx="3" fill="#b91c1c"/>
+  <text x="965" y="196.5" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="700">Spatial &amp; Haze Audits · 18 EDA</text>
+  <circle cx="890" cy="222" r="7.5" fill="#991b1b"/>
+  <text x="890" y="225" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="700">1</text>
+  <text x="903" y="224" fill="#7f1d1d" font-size="8.9"><tspan font-weight="700">Stride-512 overlap:</tspan> 93 pairs → spatial folds + purging</text>
+  <circle cx="890" cy="247" r="7.5" fill="#991b1b"/>
+  <text x="890" y="250" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="700">2</text>
+  <text x="903" y="249" fill="#7f1d1d" font-size="8.9"><tspan font-weight="700">Stretch &amp; shift:</tspan> block haze · NoData clouds · thr 0.10–0.15</text>
+
+  <line x1="1057" y1="267" x2="1057" y2="282" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+  <!-- F Stage 3: Model -->
+  <rect x="872" y="286" width="370" height="90" rx="8" fill="#ffffff" stroke="#99f6e4" stroke-width="1.2" filter="url(#cardShadow)"/>
+  <rect x="882" y="277" width="138" height="15" rx="3" fill="#0f172a"/>
+  <text x="951" y="287.5" text-anchor="middle" fill="#ffffff" font-size="8" font-weight="700">Satellite ViT + DPT-FPN</text>
+  <text x="886" y="309" fill="#0f172a" font-size="10.8" font-weight="700">DINOv3 ViT-L/16 SAT-493M</text>
+  <text x="886" y="326" fill="#475569" font-size="9">DPT multi-level reassemble + FPN + stride-4 RGB stem</text>
+  <text x="886" y="341" fill="#475569" font-size="9">BCE + soft-Jaccard · AdamW LLRD · random 768 crops</text>
+  <text x="886" y="361" fill="#0d9488" font-size="8.6" font-weight="700">full-tile D4 TTA (8 views)  ·  NoData mask  ·  5-fold CV</text>
+
+  <line x1="1057" y1="376" x2="1057" y2="391" stroke="#1e293b" stroke-width="1.5" marker-end="url(#arrowDark)"/>
+
+  <!-- F Stage 4: Result -->
+  <rect x="872" y="395" width="370" height="63" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5" filter="url(#cardShadow)"/>
+  <text x="890" y="421" fill="#115e59" font-size="9.5" font-weight="700">MICRO IoU</text>
+  <text x="890" y="443" fill="#0f172a" font-size="21" font-weight="800" letter-spacing="-0.5">0.64482</text>
+  <line x1="1020" y1="408" x2="1020" y2="446" stroke="#99f6e4" stroke-width="1.2"/>
+  <text x="1036" y="422" fill="#0f172a" font-size="11" font-weight="700">Private Rank  7 / 10</text>
+  <text x="1036" y="438" fill="#475569" font-size="8.9">multi-run ensemble</text>
+  <text x="1036" y="450" fill="#0d9488" font-size="8.3" font-weight="600">alt: frozen ViT-7B SAT</text>
+
+  <!-- ==================== GUTTER ARROWS TO STANDING ==================== -->
+  <path d="M 223 472 L 223 482 L 858 482 L 858 504" fill="none" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowBlue)"/>
+  <path d="M 640 472 L 640 491 L 918 491 L 918 504" fill="none" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowPurple)"/>
+  <line x1="1057" y1="472" x2="1057" y2="504" stroke="#0d9488" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#arrowTeal)"/>
+
+  <!-- ==================== BOTTOM SHARED BAND ==================== -->
+
+  <!-- Compute & Engineering Discipline -->
+  <rect x="24" y="508" width="526" height="86" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="1.3" stroke-dasharray="5,4"/>
+  <rect x="36" y="497" width="188" height="20" rx="4" fill="#0f172a"/>
+  <text x="130" y="510.5" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700">Shared Compute &amp; Rigor</text>
+
+  <rect x="38" y="524" width="160" height="56" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1" filter="url(#cardShadow)"/>
+  <text x="118" y="544" text-anchor="middle" fill="#0f172a" font-size="9.8" font-weight="700">1× RTX 5090 (32 GB)</text>
+  <text x="118" y="558" text-anchor="middle" fill="#475569" font-size="8.4">Vast.ai · CUDA 12.8+</text>
+  <text x="118" y="571" text-anchor="middle" fill="#334155" font-size="8" font-weight="600">gated HF DINOv3 weights</text>
+
+  <rect x="208" y="524" width="160" height="56" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1" filter="url(#cardShadow)"/>
+  <text x="288" y="544" text-anchor="middle" fill="#0f172a" font-size="9.8" font-weight="700">59+ Audit Scripts</text>
+  <text x="288" y="558" text-anchor="middle" fill="#475569" font-size="8.4">Task 1: 41 · Final: 18</text>
+  <text x="288" y="571" text-anchor="middle" fill="#334155" font-size="8" font-weight="600">Task 2 EDA runs on CPU</text>
+
+  <rect x="378" y="524" width="158" height="56" rx="7" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.1" filter="url(#cardShadow)"/>
+  <text x="457" y="544" text-anchor="middle" fill="#0f172a" font-size="9.8" font-weight="700">Zero-Leak Validation</text>
+  <text x="457" y="558" text-anchor="middle" fill="#475569" font-size="8.4">Patient GroupKF · Log L1</text>
+  <text x="457" y="571" text-anchor="middle" fill="#334155" font-size="8" font-weight="600">purged spatial folds</text>
+
+  <!-- Final Standing Card -->
+  <rect x="572" y="508" width="684" height="86" rx="10" fill="#fffbeb" stroke="#d97706" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <rect x="584" y="497" width="232" height="20" rx="4" fill="#0f172a"/>
+  <text x="700" y="510.5" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700">Overall · Private LB + Presentation</text>
+
+  <rect x="586" y="524" width="656" height="56" rx="7" fill="#ffffff" stroke="#fcd34d" stroke-width="1.2" filter="url(#cardShadow)"/>
+  <!-- Trophy icon -->
+  <circle cx="622" cy="552" r="17" fill="#fef3c7"/>
+  <path d="M615 543 H629 V549 C629 553.5 625.8 556.5 622 556.5 C618.2 556.5 615 553.5 615 549 Z" fill="none" stroke="#d97706" stroke-width="1.6"/>
+  <path d="M615 545.5 H612 C612 549 613.5 551 615.5 551 M629 545.5 H632 C632 549 630.5 551 628.5 551" fill="none" stroke="#d97706" stroke-width="1.4"/>
+  <line x1="622" y1="556.5" x2="622" y2="561" stroke="#d97706" stroke-width="1.6"/>
+  <line x1="617" y1="561" x2="627" y2="561" stroke="#d97706" stroke-width="1.7" stroke-linecap="round"/>
+
+  <text x="652" y="548" fill="#0f172a" font-size="14" font-weight="800" letter-spacing="-0.2">4th Place Overall — Juara Harapan 1</text>
+  <text x="652" y="566" fill="#475569" font-size="9.2">Private LB scores + final judged deck (final/presentation.pdf)  ·  IndomaretLabtekV</text>
+
+  <rect x="1080" y="534" width="146" height="36" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="1"/>
+  <text x="1153" y="549.5" text-anchor="middle" fill="#92400e" font-size="8.7" font-weight="700">3 Track Finishes</text>
+  <text x="1153" y="562.5" text-anchor="middle" fill="#78350f" font-size="8.3">5/65  ·  6/62  ·  7/10</text>
+
+  <!-- Footer -->
+  <text x="640" y="620" text-anchor="middle" fill="#64748b" font-size="9.5">Leak-free validation and metric-aligned loss drove bigger gains than backbone swaps  ·  Team: athillazaidan, nicholaswisee, riantamaputra (IndomaretLabtekV)</text>
+</svg>
