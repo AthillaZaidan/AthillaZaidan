@@ -2,7 +2,8 @@
 
 # Hi, I'm Athilla Zaidan 👋
 
-**CS @ Institut Teknologi Bandung** · SWE, AI/ML & MLOps
+**CS @ Institut Teknologi Bandung** 
+SWE, AI/ML, Currently learning Infra & MLOps
 
 <p>
   <a href="https://athilla.tech">
